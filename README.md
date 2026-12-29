@@ -15,7 +15,7 @@ except as permitted by applicable law or written agreement.
 
 # Locke Direct
 
-_Older edition. Private details have been removed from this revision._
+[Release guide and comparison](RELEASE.md) · [Share feedback](https://github.com/Locke-Development/Locke_Direct/discussions)
 
 **Legal document automation · United States**
 
@@ -32,6 +32,14 @@ A borrower and lender agree on the amount and interest rate. They still need to 
 1. **Select the document.** Choose a promissory note from the catalog or describe the transaction to Ask Locke for a recommendation. Select the state. Where relevant, the interview also asks for a county or address.
 2. **Set the repayment terms.** Enter the parties, loan amount, interest rate, and payment schedule. The “Why this matters” guidance explains how individual choices affect the agreement.
 3. **Review the full text.** Check the first payment date and installment terms against the agreed schedule. Correct any entries before paying, then download the PDF and editable DOCX.
+
+## Where AI fits
+
+If you only know how to describe the situation, Ask Locke can suggest a document. The interview explains the consequences of choices in ordinary language. The service assembles the wording from existing clauses according to your selections and applicable rules. Review the names, dates, amounts and obligations in the [full preview](https://www.lockedirect.com/how-it-works).
+
+## What happens to your information
+
+The [privacy policy](https://www.lockedirect.com/privacy) excludes questionnaire answers and document text from analytics. Draft answers stay in your browser between sessions. The service processes answers to assemble the document and retains checkout information and purchased content for payment, recovery and revisions. Ask Locke sends the current situation description to an AI provider. The policy says OpenAI does not use that description to train models and may keep requests for up to 30 days for abuse monitoring. Leave identifying details out of the description.
 
 ## Four levels of drafting assistance
 
@@ -94,6 +102,22 @@ _These comparisons describe vendor documentation and illustrate what to evaluate
 
 ## Product documentation
 
+- [Product catalog](https://www.lockedirect.com/agreements)
+- [Jurisdiction selection](https://www.lockedirect.com/jurisdictions)
+- [Interview and preview](https://www.lockedirect.com/how-it-works)
+- [Pricing](https://www.lockedirect.com/pricing)
+- [Refund policy](https://www.lockedirect.com/refund-policy)
+- [Privacy policy](https://www.lockedirect.com/privacy)
+- [Video demonstration](https://www.lockedirect.com/media/locke-direct-demo.mp4)
+- [Review your document](https://github.com/Locke-Development/Locke_Direct/blob/main/DOCUMENT-ASSEMBLY.md)
+- [Methodology](https://github.com/Locke-Development/Locke_Direct/blob/main/METHODOLOGY.md)
+
+This showcase covers the customer workflow. The application is proprietary.
+
 Locke Direct provides document preparation software. Locke Development is not a law firm and does not provide legal advice.
 
 [Locke Development](https://lockedevelopment.com/) · [Business inquiries on LinkedIn](https://www.linkedin.com/in/randy-v-27b238178/)
+
+## Help improve Locke Direct
+
+**Which question made you stop and wonder how your answer would change the document?** [Share your suggestion in Discussions](https://github.com/Locke-Development/Locke_Direct/discussions) or [report a problem](https://github.com/Locke-Development/Locke_Direct/issues). Describe the step, what you expected and what happened. Posts are public. Use fictional examples and leave out names, documents, account details and screenshots containing personal information.
